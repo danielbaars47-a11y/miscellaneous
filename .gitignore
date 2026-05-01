@@ -1,0 +1,75 @@
+# ----- Node / JavaScript / TypeScript -----
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.cache/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+.npm
+.yarn/
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+.env/
+*.so
+.Python
+
+# ----- Java / Kotlin / Gradle / Maven -----
+target/
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+build/
+
+# ----- Go -----
+*.exe
+*.exe~
+*.test
+*.out
+vendor/
+
+# ----- Rust -----
+target/
+Cargo.lock
+
+# ----- IDE & editor files -----
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ----- Environment / secrets -----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ----- Misc build artifacts -----
+*.log
+*.tmp
+coverage/
+.nyc_output/
